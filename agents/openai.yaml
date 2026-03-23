@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git Recap"
+  short_description: "Audit git history into narrative summaries"
+  default_prompt: "Use $git-recap to summarize my contributions in this repo over the past year."
